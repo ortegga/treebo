@@ -12,7 +12,7 @@ See the [LICENSE](LICENSE) file for the full license text.
 
 If you use this software in academic research, scientific publications, or other scholarly work, please cite the software using its DOI.
 
-**DOI:** https://doi.org/YOUR-DOI
+[![DOI](https://zenodo.org/badge/github/1479887177.svg)](https://doi.org/10.5281/zenodo.24731900)
 
 ### Suggested citation
 
