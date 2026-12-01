@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "treebo"
+dynamic = ["version"]
+description = "Prototyping framework for combinatorial tree searches (beam search, lazy-race tree search, branch and bound) with single- and multi-objective comparisons."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MPL-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Carlos Ortega Absil" }]
+keywords = [
+    "tree search",
+    "beam search",
+    "branch and bound",
+    "combinatorial optimization",
+    "multi-objective optimization",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy",
+    "pygmo",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib", "pandas", "seaborn"]
+examples = ["scipy"]
+test = ["pytest", "scipy"]
+dev = ["treebo[plot,examples,test]"]
+
+[project.urls]
+Repository = "https://github.com/ortegga/tree_search"
+
+[tool.setuptools.dynamic]
+version = { attr = "treebo.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+# Tests import the repository-level `example` package.
+pythonpath = ["."]

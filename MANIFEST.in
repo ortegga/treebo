@@ -1,0 +1,6 @@
+# Source distribution contents; the wheel only ships src/treebo.
+graft docs
+graft example
+graft test
+prune private
+global-exclude __pycache__ *.py[cod]
