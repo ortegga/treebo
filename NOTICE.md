@@ -16,7 +16,7 @@ If you use this software in academic research, scientific publications, or other
 
 ### Suggested citation
 
-Carlos Ortega Absil (2026). *treebo: a python library for single- and multi-objective tree search* (Version 0.1.0b1). Zenodo. https://doi.org/YOUR-DOI
+Carlos Ortega Absil (2026). *treebo: a python library for single- and multi-objective tree search* (Version 0.1.0b1). https://doi.org//10.5281/zenodo.24731900.
 
 Citing this software helps acknowledge the work involved in its development and maintenance.
 
