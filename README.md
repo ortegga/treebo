@@ -222,6 +222,6 @@ For copyright and attribution information, see [NOTICE.md](NOTICE.md).
 
 If you use this software in academic research, scientific publications, or other scholarly work, please cite it using its DOI.
 
-**DOI:** [https://doi.org/YOUR-DOI](https://doi.org/YOUR-DOI)
+[![DOI](https://zenodo.org/badge/github/1479887177.svg)](https://doi.org/10.5281/zenodo.24731900)
 
 For the recommended citation format, see [NOTICE.md](NOTICE.md).
